@@ -33,7 +33,7 @@ Lalu buka `http://localhost:8080`.
 
 Hubungkan repository ini ke Cloudflare Pages:
 - Framework preset: None
-- Build command: kosong
-- Build output directory: `/`
+- Build command: kosong (atau `exit 0`)
+- Build output directory: `.` (root repository)
 
 Pastikan domain public diarahkan ke proyek Pages yang terpisah dari server DSS internal.
